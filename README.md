@@ -1,3 +1,5 @@
+Gabriel Torres Ribeiro
+
  Projeto Unity — Floresta Imersiva e Templo Ancestral
 
 Este projeto foi desenvolvido na engine Unity com o objetivo de criar um ambiente imersivo e visualmente marcante, explorando elementos de natureza, arquitetura antiga e atmosfera cinematográfica.
